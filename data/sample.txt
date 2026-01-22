@@ -1,0 +1,13 @@
+Hello World!
+nisha is amazing.
+Learning nisha makes coding fun.
+File handling is an important skill.
+nisha allows you to read, write, and modify files easily.
+Hello again! Keep practicing nisha every day.
+Errors may occur, but exception handling keeps your program safe.
+Have fun exploring text processing in nisha.
+
+
+
+
+
